@@ -10,4 +10,4 @@ Here are the steps to follow when doing a new release of any of the packages:
     - check that the documentation got uploaded to `https://lab-cosmo.github.io/metatensor/<tag>`
 5. Edit the release with extra information (pre-release, list of changes and contributors, …)
 6. If updating Python packages: download the wheels and sdist from the release, and upload them to PyPI with twine
-7. If updating the Rust package: run `cargo publish` on the local repository
+7. If updating the Rust package: run `./scripts/package-core.sh` and then `cargo publish --allow-dirty` from the `metatensor/` sub directory
